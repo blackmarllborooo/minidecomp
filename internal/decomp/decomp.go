@@ -20,6 +20,9 @@ func Analyze(path string) (Result, error) {
 	}
 
 	functions := recoverFunctions(img.Symbols, img.Text.Addr, img.Text.Size)
+	if err := fillFunBlocks(instructions, functions); err != nil {
+		return Result{}, err
+	}
 
 	return Result{
 		CPU:          img.CPU,

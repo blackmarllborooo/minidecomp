@@ -14,21 +14,24 @@ func main() {
 		os.Exit(1)
 	}
 
-	fmt.Printf("CPU arch - %v\n", result.CPU)
-	for _, instruction := range result.Instructions {
-		fmt.Println(instruction.Args, instruction.Enc, instruction.Op)
-	}
+	// fmt.Printf("CPU arch - %v\n", result.CPU)
+	// for _, instruction := range result.Instructions {
+	// 	fmt.Println(instruction.Args, instruction.Enc, instruction.Op)
+	// }
 
-	fmt.Println("\n")
+	// fmt.Println("\n")
 
 	for _, function := range result.Functions {
 		fmt.Printf(
-			"name: %-10q | start: %-#12x | end: %-#12x | quantity ins: %-5d | type: %-#5x\n",
+			"name: %-10q | start: %-#12x | end: %-#12x |"+
+				"quantity ins: %-5d | type: %-#5x\nBblocks: %-12v\n\n",
 			function.Name,
 			function.Start,
 			function.End,
 			function.InstructionCount(),
 			function.Type,
+			function.Blocks,
 		)
 	}
+
 }

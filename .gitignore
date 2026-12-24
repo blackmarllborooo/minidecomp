@@ -1,1 +1,5 @@
 /bin-layout/add
+/bin-layout/conditional
+/bin-layout/*.dSYM/
+/cmd/minidecomp/__debug_bin*
+/.vscode/

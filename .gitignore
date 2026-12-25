@@ -1,5 +1,7 @@
 /bin-layout/add
 /bin-layout/conditional
+/bin-layout/countdown
+/bin-layout/branch_target
 /bin-layout/*.dSYM/
 /cmd/minidecomp/__debug_bin*
 /.vscode/

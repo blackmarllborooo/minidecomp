@@ -8,7 +8,7 @@ import (
 )
 
 func main() {
-	result, err := decomp.Analyze("bin-layout/conditional")
+	result, err := decomp.Analyze("bin-layout/branch_target")
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "minidecomp:", err)
 		os.Exit(1)
